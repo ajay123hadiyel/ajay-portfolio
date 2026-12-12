@@ -61,6 +61,20 @@
   /** Animate on scroll */
   if (window.AOS) {
     AOS.init({ duration: 700, easing: 'ease-out-cubic', once: true, offset: 60 });
+
+    // Page height changes (filters, lazy images, resize) shift element positions;
+    // recalculate so sections below never stay invisible.
+    let aosTimer;
+    const refreshAos = function () {
+      clearTimeout(aosTimer);
+      aosTimer = setTimeout(function () { AOS.refreshHard(); }, 120);
+    };
+    window.addEventListener('load', refreshAos);
+    window.addEventListener('resize', refreshAos);
+    if (window.ResizeObserver) {
+      new ResizeObserver(refreshAos).observe(document.body);
+    }
+    window.refreshAos = refreshAos;
   }
 
   /** Counters */
@@ -88,6 +102,7 @@
       items.forEach(function (item) {
         item.hidden = !(f === '*' || item.matches(f));
       });
+      if (window.refreshAos) window.refreshAos();
     });
   });
 
