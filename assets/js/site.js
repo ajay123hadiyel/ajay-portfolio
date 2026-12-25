@@ -30,7 +30,7 @@
     let current = sections[0];
     sections.forEach(function (s) { if (s.offsetTop <= pos) current = s; });
     navLinks.forEach(function (a) {
-      const active = current && a.getAttribute('href') === '#' + current.id;
+      const active = current && !a.hasAttribute('data-nav-alias') && a.getAttribute('href') === '#' + current.id;
       a.classList.toggle('active', !!active);
       if (active) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
     });
@@ -119,7 +119,7 @@
   }
 
   /** Spotlight and 3D tilt on cards */
-  document.querySelectorAll('.skill-card, .service-card, .project-card').forEach(function (card) {
+  document.querySelectorAll('.skill-card, .skill-tile, .service-card, .project-card').forEach(function (card) {
     card.addEventListener('pointermove', function (e) {
       const r = card.getBoundingClientRect();
       const x = e.clientX - r.left;

@@ -62,7 +62,7 @@
           <li><a href="#skills">Skills</a></li>
           <li><a href="#resume">Resume</a></li>
           <li><a href="#portfolio">Portfolio</a></li>
-          <li><a href="#case-studies">Case Studies</a></li>
+          <li><a href="#portfolio" data-nav-alias>Case Studies</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -108,7 +108,7 @@
       <div class="container" data-aos="fade-up">
         <div class="stats-card">
           <div class="stat"><span class="stat-icon"><i class="bi bi-calendar-check" aria-hidden="true"></i></span><div><span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter">6</span>+</span><span class="stat-label">Years Experience<br>Web development</span></div></div>
-          <div class="stat"><span class="stat-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></span><div><span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter">12</span></span><span class="stat-label">Featured Projects<br>Selected portfolio</span></div></div>
+          <div class="stat"><span class="stat-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></span><div><span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="1" class="purecounter">15</span></span><span class="stat-label">Featured Projects<br>Selected portfolio</span></div></div>
           <div class="stat"><span class="stat-icon"><i class="bi bi-building" aria-hidden="true"></i></span><div><span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="purecounter">3</span></span><span class="stat-label">Companies<br>Career experience</span></div></div>
           <div class="stat"><span class="stat-icon"><i class="bi bi-hospital" aria-hidden="true"></i></span><div><span class="stat-num"><span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter">6</span></span><span class="stat-label">Hotel Projects<br>Selected work</span></div></div>
         </div>
@@ -148,7 +148,7 @@
               <li class="info-item"><i class="bi bi-calendar-check" aria-hidden="true"></i><div><small>Experience</small><span>6+ Years</span></div></li>
               <li class="info-item"><i class="bi bi-laptop" aria-hidden="true"></i><div><small>Work</small><span>Freelance / Remote opportunities</span></div></li>
             </ul>
-            <p>My work includes booking integrations, AJAX-driven functionality, dynamic pricing and product configurators, data scraping, cron automation and reusable frontend components. I focus on turning client requirements into reliable web experiences.</p>
+            <p>My work includes booking integrations, REST API data syncs, Stripe payment and MemberPress workflows, AJAX-driven functionality, dynamic pricing and product configurators, data scraping, cron automation and reusable frontend components. I focus on turning client requirements into reliable web experiences.</p>
             <div class="about-actions">
               <a class="btn-x btn-grad" href="mailto:ajayhadiyel5@gmail.com?subject=Project%20Inquiry">Start a Project</a>
               <a class="btn-x btn-outline" href="assets/downloads/Ajay_Hadiyel_Resume_2026.pdf" download><i class="bi bi-download" aria-hidden="true"></i> Download Resume (PDF)</a>
@@ -276,6 +276,60 @@
           <button type="button" data-filter=".filter-branding" aria-pressed="false">CMS / Shopify</button>
         </div>
         <div class="project-grid">
+          <div class="project-item filter-app">
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/img/case-studies/roberts-resorts.jpg" width="1024" height="768" loading="lazy" alt="Diagram of the Roberts Resorts WordPress multisite structure: a shared theme and ACF blocks, a main site and resort subsites">
+                <span class="project-title">Roberts Resorts</span>
+                <div class="project-actions">
+                  <a href="case-studies/roberts-resorts.html" aria-label="Read case study: Roberts Resorts"><i class="bi bi-link-45deg" aria-hidden="true"></i></a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="status-pill">In progress</span>
+                <p class="overview">Multi-resort RV brand website rebuilt as a WordPress multisite.</p>
+                <p class="work"><strong>My work:</strong> WordPress Multisite development, ACF Pro, custom ACF Gutenberg blocks, a listings post type with taxonomies, and the related frontend styling.</p>
+                <ul class="project-tech"><li>WordPress Multisite</li><li>ACF Pro</li><li>Gutenberg blocks</li></ul>
+                <a class="project-link" href="case-studies/roberts-resorts.html">Read Case Study<span class="visually-hidden"> (Roberts Resorts)</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="project-item filter-app">
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/img/case-studies/camping-carolinas.jpg" width="1024" height="768" loading="lazy" alt="Diagram of the Camping Carolinas data flow from the GrowthZone API through a nightly sync into WordPress, the directory, the map and search">
+                <span class="project-title">Camping Carolinas</span>
+                <div class="project-actions">
+                  <a href="case-studies/camping-carolinas.html" aria-label="Read case study: Camping Carolinas"><i class="bi bi-link-45deg" aria-hidden="true"></i></a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="status-pill">In progress</span>
+                <p class="overview">Campground directory for a Carolinas association, fed from the GrowthZone API.</p>
+                <p class="work"><strong>My work:</strong> GrowthZone REST API integration and nightly sync, the directory with search, filters, map and city or ZIP distance search, and the frontend UI. The project data covers 146 campgrounds.</p>
+                <ul class="project-tech"><li>WordPress</li><li>GrowthZone API</li><li>Leaflet</li></ul>
+                <a class="project-link" href="case-studies/camping-carolinas.html">Read Case Study<span class="visually-hidden"> (Camping Carolinas)</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+          <div class="project-item filter-app">
+            <article class="project-card">
+              <div class="project-media">
+                <img src="assets/img/case-studies/desktop-audit-quiz.jpg" width="1024" height="768" loading="lazy" alt="Diagram of the Desktop Audit payment and account flow and the quiz, PDF report and Mailchimp flow">
+                <span class="project-title">Desktop Audit &amp; Quiz</span>
+                <div class="project-actions">
+                  <a href="case-studies/desktop-audit-quiz.html" aria-label="Read case study: Desktop Audit &amp; Quiz"><i class="bi bi-link-45deg" aria-hidden="true"></i></a>
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="status-pill">Completed, not yet released</span>
+                <p class="overview">Paid audit membership and multi-step quiz for a business-services client.</p>
+                <p class="work"><strong>My work:</strong> Stripe and MemberPress customization, custom login, branded emails, and the quiz with submission management, PDF reports and Mailchimp.</p>
+                <ul class="project-tech"><li>Stripe</li><li>MemberPress</li><li>Mailchimp</li></ul>
+                <a class="project-link" href="case-studies/desktop-audit-quiz.html">Read Case Study<span class="visually-hidden"> (Desktop Audit &amp; Quiz)</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
           <div class="project-item filter-app">
             <article class="project-card">
               <div class="project-media">
@@ -500,45 +554,8 @@
       </div>
     </section>
 
-    <!-- Case studies -->
-    <section id="case-studies" class="section" aria-labelledby="cs-title">
-      <div class="container">
-        <div class="section-head" data-aos="fade-up">
-          <span class="eyebrow">In depth</span>
-          <h2 id="cs-title">Case Studies</h2>
-          <p>Three WordPress projects, with what each one involved and the part I played in it.</p>
-        </div>
-        <div class="cs-grid">
-          <article class="skill-card cs-card" data-aos="fade-up" data-aos-delay="0">
-            <div class="icon-box"><i class="bi bi-buildings" aria-hidden="true"></i></div>
-            <span class="status-pill">In progress</span>
-            <h3>Roberts Resorts</h3>
-            <p>Redesign of a multi-resort RV brand site as a WordPress multisite, built with ACF Pro, custom blocks and a custom listings post type.</p>
-            <ul class="project-tech"><li>WordPress Multisite</li><li>ACF Pro</li><li>Custom blocks</li><li>Post types</li></ul>
-            <a class="project-link" href="case-studies/roberts-resorts.html">Read Case Study<span class="visually-hidden"> (Roberts Resorts)</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-          </article>
-          <article class="skill-card cs-card" data-aos="fade-up" data-aos-delay="90">
-            <div class="icon-box"><i class="bi bi-signpost-split" aria-hidden="true"></i></div>
-            <span class="status-pill">In progress</span>
-            <h3>Camping Carolinas</h3>
-            <p>A campground directory for a Carolinas association. It syncs member data from the GrowthZone API every night and offers filters, a map and distance search.</p>
-            <ul class="project-tech"><li>WordPress</li><li>GrowthZone API</li><li>ACF Pro</li><li>Leaflet</li></ul>
-            <a class="project-link" href="case-studies/camping-carolinas.html">Read Case Study<span class="visually-hidden"> (Camping Carolinas)</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-          </article>
-          <article class="skill-card cs-card" data-aos="fade-up" data-aos-delay="180">
-            <div class="icon-box"><i class="bi bi-clipboard-check" aria-hidden="true"></i></div>
-            <span class="status-pill">Completed, on staging</span>
-            <h3>Desktop Audit and High Engagement Quiz</h3>
-            <p>A paid audit membership and a multi-step quiz for a business-services client, with Stripe, MemberPress, branded emails, PDF reports and Mailchimp.</p>
-            <ul class="project-tech"><li>Stripe</li><li>MemberPress</li><li>Mailchimp</li><li>PDF reports</li></ul>
-            <a class="project-link" href="case-studies/desktop-audit-quiz.html">Read Case Study<span class="visually-hidden"> (Desktop Audit and High Engagement Quiz)</span> <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- Services -->
-    <section id="services" class="section alt">
+    <section id="services" class="section">
       <div class="container">
         <div class="section-head" data-aos="fade-up">
           <span class="eyebrow">What I offer</span>
